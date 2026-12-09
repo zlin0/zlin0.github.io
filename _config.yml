@@ -40,9 +40,9 @@ author:
   avatar           : "profile.jpg"
   name             : "Lin Zhang"
   pronouns         : # example: "she/her"  
-  bio              : "Postdoc@JHU | speech security and privacy"
-  location         : "Baltimore, MD 21218, USA"
-  employer         : "Johns Hopkins University"
+  bio              : "Research Scientist II @ Pindrop | safety and security of speech AI"
+  location         : "Atlanta, GA, USA"
+  employer         : "Pindrop"
   # uri              : https://www.clsp.jhu.edu/
   email            : "zlin[at]ieee[dot]org" 
 

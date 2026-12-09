@@ -41,3 +41,16 @@
     "vendor/font-awesome/solid",
     "vendor/font-awesome/brands"
 ;
+.inline-logo { height: 1.25em; width: auto; vertical-align: -0.25em; margin-right: 0.25em; display: inline; }
+.inline-logo[src*="nii.svg"] { height: 0.85em; vertical-align: -0.05em; }
+.news-more { margin: 0.5em 0 1.5em; }
+.news-more summary { cursor: pointer; color: #7a8288; }
+.news-more ul { margin-top: 0.5em; }
+
+/* Compact visitor widgets on the home page */
+.visitor-widgets { display: flex; flex-wrap: wrap; gap: 1.5em; align-items: flex-start; margin-top: 2em; }
+.visitor-widgets section { margin: 0; }
+.visitor-widgets h2 { font-size: 0.75em; color: #7a8288; border: 0; margin: 0 0 0.4em; font-weight: normal; }
+.visitor-widgets .visitor-map__embed { width: 160px; overflow: hidden; }
+.visitor-widgets .visitor-map__embed img, .visitor-widgets .visitor-map__embed canvas, .visitor-widgets .visitor-map__embed iframe { max-width: 160px !important; height: auto !important; }
+.visitor-widgets .flag-counter__embed img { width: 160px; height: auto; }
