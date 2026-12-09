@@ -1,22 +1,27 @@
 var addressPoints = [
   [
-    "Talk 2 on Relevant Topic in Your Field<br />London School of Testing; London, UK",
-    51.4893335,
-    -0.14405508452768728
+    "'Whether and When': Detection and Localization of Partially Spoofed Audio<br />Huawei Shield Trustworthy Lab | Brno University of Technology; Online",
+    43.5904719,
+    3.8595132
   ],
   [
-    "Tutorial 1 on Relevant Topic in Your Field<br />UC-Berkeley Institute for Testing Science; Berkeley, CA, USA",
-    37.8708393,
-    -122.272863
+    "Minor Manipulations, Major Threat: An Overview of Partially Fake Audio and Its Evolution in the LLM Era<br />ICSPCC 2026 | WHU | DKU; China",
+    34.5412252,
+    108.9237067
   ],
   [
-    "Conference Proceeding talk 3 on Relevant Topic in Your Field<br />Testing Institute of America 2014 Annual Conference; Los Angeles, CA, USA",
-    34.0536909,
-    -118.242766
+    "'Whether, When, What': Detection, Localization, and Diarization of Partially Spoofed Audio<br />BUT | ISCA SPSC-SIG; Online",
+    43.5904719,
+    3.8595132
   ],
   [
-    "Talk 1 on Relevant Topic in Your Field<br />UC San Francisco, Department of Testing; San Francisco, CA, USA",
-    37.7792588,
-    -122.4193286
+    "What\u2019s Happening on Partial Spoof?<br />University of Eastern Finland (UEF); Finland",
+    63.2467777,
+    25.9209164
+  ],
+  [
+    "An Overview of Partially Fake Speech<br />IEEE Signal Processing Society Webinar; Online",
+    43.5904719,
+    3.8595132
   ]
 ];
