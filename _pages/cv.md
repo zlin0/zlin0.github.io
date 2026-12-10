@@ -22,7 +22,7 @@ Work experience
   - Focus: Speech Security, Deepfake Voice Detection
 
 * Postdoctoral Fellow
-  - April 2025 -- 2026  
+  - March 2025 -- May 2026  
   - <img class="inline-logo" src="/images/logos/jhu.png" alt="Johns Hopkins University logo">Johns Hopkins University (Dr. Nicholas Andrews, Dr. Matthew Wiesner, Dr. Leibny Paola Garcia, Prof. Sanjeev Khudanpur) — Baltimore, United States  
   - Focus: Speech Security and Privacy
 
