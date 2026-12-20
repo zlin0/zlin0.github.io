@@ -1,6 +1,6 @@
 var addressPoints = [
   [
-    "'Whether and When': Detection and Localization of Partially Spoofed Audio<br />Huawei Shield Trustworthy Lab | Brno University of Technology; Online",
+    "'Whether, When, What': Detection, Localization, and Diarization of Partially Spoofed Audio<br />BUT | ISCA SPSC-SIG; Online",
     43.5904719,
     3.8595132
   ],
@@ -10,7 +10,12 @@ var addressPoints = [
     108.9237067
   ],
   [
-    "'Whether, When, What': Detection, Localization, and Diarization of Partially Spoofed Audio<br />BUT | ISCA SPSC-SIG; Online",
+    "Minor Manipulations, Major Threat: An Overview of Partially Fake Speech<br />IEEE Signal Processing Society Webinar; Online",
+    43.5904719,
+    3.8595132
+  ],
+  [
+    "'Whether and When': Detection and Localization of Partially Spoofed Audio<br />Huawei Shield Trustworthy Lab | Brno University of Technology; Online",
     43.5904719,
     3.8595132
   ],
@@ -18,10 +23,5 @@ var addressPoints = [
     "What\u2019s Happening on Partial Spoof?<br />University of Eastern Finland (UEF); Finland",
     63.2467777,
     25.9209164
-  ],
-  [
-    "An Overview of Partially Fake Speech<br />IEEE Signal Processing Society Webinar; Online",
-    43.5904719,
-    3.8595132
   ]
 ];
