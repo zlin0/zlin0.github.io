@@ -36,7 +36,7 @@ Work experience
   - <img class="inline-logo" src="/images/logos/nii.svg" alt="National Institute of Informatics logo">National Institute of Informatics (Prof. Junichi Yamagishi) — Tokyo, Japan  
   - Highlights:
     - Defined a new spoofing scenario — **Partial Spoof**
-    - Built the PartialSpoof database (more than 5k+ downloads)
+    - Built the PartialSpoof database (more than 5k downloads)
     - Defined tasks and measurements for Partial Spoof
     - Proposed several benchmark countermeasures
 
@@ -58,8 +58,8 @@ Education
 * <img class="inline-logo" src="/images/logos/nii.svg" alt="National Institute of Informatics logo">Ph.D in SOKENDAI/NII, Tokyo, Japan. Oct. 2020 -- Mar. 2024
   - Supervisor: [Prof. Junichi Yamagishi](https://yamagishilab.jp/); Mentor: [Dr. Xin Wang](https://tonywangx.github.io/), [Dr. Erica Cooper](https://researchmap.jp/ecooper?lang=en)
   - Focus: Anti-spoofing (Partial Spoof), Speaker Recognition
-  - Thesis: ``Whether, When, What'': Detection, Localization, and Diarization of Partially Spoofed Audio
-* <img class="inline-logo" src="/images/logos/tju.png" alt="Tianjin University logo">M.S. in Tianjin University, Tianjin, China. Sep. 2017 –- Jan. 2020 
+  - Thesis: “Whether, When, What”: Detection, Localization, and Diarization of Partially Spoofed Audio
+* <img class="inline-logo" src="/images/logos/tju.png" alt="Tianjin University logo">M.S. in Tianjin University, Tianjin, China. Sep. 2017 – Jan. 2020 
   - Supervisor: [Prof. Kiyoshi Honda](http://112.27.229.103:8387/static/Honda_website_updated_2022/index.html) and Prof. Jianguo Wei
   - Focus: Speaker Recognition, Speech Production, Speech Recognition
   - Thesis: Study on Static Individual Characteristics for Speaker Recognition

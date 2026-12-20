@@ -1,5 +1,5 @@
 ---
-title: "An Overview of Partially Fake Speech"
+title: "Minor Manipulations, Major Threat: An Overview of Partially Fake Speech"
 collection: talks
 type: "Webinar"
 permalink: /talks/2025-11-20-ieee-sps-webinar
